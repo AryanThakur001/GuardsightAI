@@ -1,0 +1,18 @@
+# GuardSight AI v2.0 — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core detection
+ultralytics>=8.0.0          # YOLOv8 — object detection & tracking
+opencv-python>=4.8.0        # Video capture & frame processing
+
+# Audio alarm
+pygame>=2.5.0               # MP3 alarm playback
+
+# Web dashboard
+flask>=3.0.0                # Dashboard server
+
+# Environment variable management
+python-dotenv>=1.0.0        # Load .env credentials file
+
+# Optional: Weapon model download
+roboflow>=1.1.0             # Download fine-tuned weapon model

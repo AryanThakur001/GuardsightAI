@@ -1,0 +1,313 @@
+2026-03-22 15:54:37  [INFO    ]  ============================================================
+2026-03-22 15:54:37  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-22 15:54:37  [INFO    ]  ============================================================
+2026-03-22 15:54:37  [INFO    ]  Database ready: guardsight.db
+2026-03-22 15:54:37  [WARNING ]  Email not configured. Set GUARDSIGHT_EMAIL, GUARDSIGHT_PASSWORD, GUARDSIGHT_RECIPIENT in .env
+2026-03-22 15:54:38  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-22 15:54:38  [WARNING ]  Weapon model not found — weapon detection disabled. Run download_weapon.py to enable it.
+2026-03-22 15:54:45  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-22 15:55:09  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260322_155509.jpg
+2026-03-22 15:55:09  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260322_155509.jpg
+2026-03-22 15:55:09  [INFO    ]  (Email skipped — no credentials) ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-22 15:55:09  [WARNING ]  ALERT: Loitering 15s
+2026-03-22 15:55:25  [INFO    ]  Restricted zone set: (793,174)→(1070,328)
+2026-03-22 15:55:36  [INFO    ]  Quit requested.
+2026-03-22 15:55:36  [INFO    ]  Shutting down...
+2026-03-22 15:55:36  [INFO    ]  Database closed.
+2026-03-22 15:55:36  [INFO    ]  GuardSight AI stopped. Total alerts: 1
+2026-03-22 16:05:16  [INFO    ]  ============================================================
+2026-03-22 16:05:16  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-22 16:05:16  [INFO    ]  ============================================================
+2026-03-22 16:05:16  [INFO    ]  Database ready: guardsight.db
+2026-03-22 16:05:17  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-22 16:05:17  [WARNING ]  Weapon model not found — weapon detection disabled. Run download_weapon.py to enable it.
+2026-03-22 16:05:23  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-22 16:05:28  [INFO    ]  Restricted zone set: (489,368)→(866,682)
+2026-03-22 16:05:28  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260322_160528.jpg
+2026-03-22 16:05:28  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260322_160528.jpg
+2026-03-22 16:05:28  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-03-22 16:05:34  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260322_160534.jpg
+2026-03-22 16:05:34  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260322_160534.jpg
+2026-03-22 16:05:34  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-03-22 16:05:38  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-03-22 16:05:43  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-03-22 16:05:58  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260322_160558.jpg
+2026-03-22 16:05:58  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260322_160558.jpg
+2026-03-22 16:05:58  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-03-22 16:06:05  [INFO    ]  Restricted zone set: (199,394)→(657,596)
+2026-03-22 16:06:10  [INFO    ]  Restricted zone set: (394,234)→(948,652)
+2026-03-22 16:06:11  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-03-22 16:06:13  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260322_160613.jpg
+2026-03-22 16:06:13  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260322_160613.jpg
+2026-03-22 16:06:13  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-03-22 16:06:15  [INFO    ]  Quit requested.
+2026-03-22 16:06:15  [INFO    ]  Shutting down...
+2026-03-22 16:06:16  [INFO    ]  Database closed.
+2026-03-22 16:06:16  [INFO    ]  GuardSight AI stopped. Total alerts: 4
+2026-03-23 14:24:33  [INFO    ]  ============================================================
+2026-03-23 14:24:33  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-23 14:24:33  [INFO    ]  ============================================================
+2026-03-23 14:24:33  [INFO    ]  Database ready: guardsight.db
+2026-03-23 14:24:33  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-23 14:24:34  [WARNING ]  Weapon model not found — weapon detection disabled. Run download_weapon.py to enable it.
+2026-03-23 14:24:43  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-23 14:24:46  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260323_142446.jpg
+2026-03-23 14:24:46  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260323_142446.jpg
+2026-03-23 14:24:46  [WARNING ]  ALERT: Crowd density — 5 persons
+2026-03-23 14:24:53  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-03-23 14:25:00  [INFO    ]  Restricted zone set: (17,312)→(212,603)
+2026-03-23 14:25:00  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260323_142500.jpg
+2026-03-23 14:25:00  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260323_142500.jpg
+2026-03-23 14:25:00  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-03-23 14:25:01  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260323_142501.jpg
+2026-03-23 14:25:01  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260323_142501.jpg
+2026-03-23 14:25:01  [WARNING ]  ALERT: Loitering 15s
+2026-03-23 14:25:07  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-03-23 14:25:09  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-23 14:25:16  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260323_142516.jpg
+2026-03-23 14:25:16  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260323_142516.jpg
+2026-03-23 14:25:16  [WARNING ]  ALERT: Crowd density — 5 persons
+2026-03-23 14:25:17  [INFO    ]  Quit requested.
+2026-03-23 14:25:17  [INFO    ]  Shutting down...
+2026-03-23 14:25:17  [INFO    ]  Database closed.
+2026-03-23 14:25:18  [INFO    ]  GuardSight AI stopped. Total alerts: 4
+2026-03-24 01:12:42  [INFO    ]  ============================================================
+2026-03-24 01:12:42  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-24 01:12:42  [INFO    ]  ============================================================
+2026-03-24 01:12:42  [INFO    ]  Database ready: guardsight.db
+2026-03-24 01:12:42  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-24 01:12:42  [INFO    ]  Weapon model loaded: weapon_model.pt
+2026-03-24 01:14:21  [INFO    ]  ============================================================
+2026-03-24 01:14:21  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-24 01:14:21  [INFO    ]  ============================================================
+2026-03-24 01:14:21  [INFO    ]  Database ready: guardsight.db
+2026-03-24 01:14:22  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-24 01:14:22  [INFO    ]  Weapon model loaded: weapon_model.pt
+2026-03-24 01:14:29  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-24 01:15:24  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260324_011524.jpg
+2026-03-24 01:15:24  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260324_011524.jpg
+2026-03-24 01:15:24  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-03-24 01:15:27  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260324_011527.jpg
+2026-03-24 01:15:27  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260324_011527.jpg
+2026-03-24 01:15:27  [CRITICAL]  ALERT: Weapon detected (conf=65%)
+2026-03-24 01:15:33  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-03-24 01:15:35  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-24 01:15:57  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260324_011557.jpg
+2026-03-24 01:15:57  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260324_011557.jpg
+2026-03-24 01:15:57  [CRITICAL]  ALERT: Weapon detected (conf=71%)
+2026-03-24 01:16:04  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-24 01:16:10  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260324_011610.jpg
+2026-03-24 01:16:10  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260324_011610.jpg
+2026-03-24 01:16:10  [WARNING ]  ALERT: Loitering 15s
+2026-03-24 01:16:16  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-24 01:16:27  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260324_011627.jpg
+2026-03-24 01:16:27  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260324_011627.jpg
+2026-03-24 01:16:27  [CRITICAL]  ALERT: Weapon detected (conf=93%)
+2026-03-24 01:16:33  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260324_011633.jpg
+2026-03-24 01:16:33  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260324_011633.jpg
+2026-03-24 01:16:33  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-03-24 01:16:34  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-24 01:16:40  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-03-24 01:16:40  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260324_011640.jpg
+2026-03-24 01:16:40  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260324_011640.jpg
+2026-03-24 01:16:40  [WARNING ]  ALERT: Loitering 45s
+2026-03-24 01:16:46  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-24 01:16:57  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260324_011657.jpg
+2026-03-24 01:16:57  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260324_011657.jpg
+2026-03-24 01:16:57  [CRITICAL]  ALERT: Weapon detected (conf=64%)
+2026-03-24 01:17:03  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-24 01:17:10  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260324_011710.jpg
+2026-03-24 01:17:10  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260324_011710.jpg
+2026-03-24 01:17:10  [WARNING ]  ALERT: Loitering 75s
+2026-03-24 01:17:14  [INFO    ]  Restricted zone set: (1043,98)→(1043,98)
+2026-03-24 01:17:15  [INFO    ]  Quit requested.
+2026-03-24 01:17:15  [INFO    ]  Shutting down...
+2026-03-24 01:17:16  [INFO    ]  Database closed.
+2026-03-24 01:17:16  [INFO    ]  GuardSight AI stopped. Total alerts: 9
+2026-03-25 13:49:11  [INFO    ]  ============================================================
+2026-03-25 13:49:11  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-25 13:49:11  [INFO    ]  ============================================================
+2026-03-25 13:49:11  [INFO    ]  Database ready: guardsight.db
+2026-03-25 13:49:12  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-25 13:49:12  [INFO    ]  Weapon model loaded: weapon_model.pt
+2026-03-25 13:49:19  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-25 13:49:23  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260325_134923.jpg
+2026-03-25 13:49:23  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260325_134923.jpg
+2026-03-25 13:49:23  [CRITICAL]  ALERT: Weapon detected (conf=84%)
+2026-03-25 13:49:26  [INFO    ]  Restricted zone set: (1271,592)→(1271,592)
+2026-03-25 13:49:30  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-25 13:49:38  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260325_134938.jpg
+2026-03-25 13:49:38  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260325_134938.jpg
+2026-03-25 13:49:38  [WARNING ]  ALERT: Loitering 15s
+2026-03-25 13:49:46  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-25 13:49:53  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260325_134953.jpg
+2026-03-25 13:49:53  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260325_134953.jpg
+2026-03-25 13:49:53  [CRITICAL]  ALERT: Weapon detected (conf=90%)
+2026-03-25 13:50:01  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-25 13:50:08  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260325_135008.jpg
+2026-03-25 13:50:08  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260325_135008.jpg
+2026-03-25 13:50:08  [WARNING ]  ALERT: Loitering 45s
+2026-03-25 13:50:10  [INFO    ]  Restricted zone set: (950,116)→(1271,684)
+2026-03-25 13:50:15  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260325_135015.jpg
+2026-03-25 13:50:15  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260325_135015.jpg
+2026-03-25 13:50:15  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-03-25 13:50:17  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-25 13:50:23  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260325_135023.jpg
+2026-03-25 13:50:23  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260325_135023.jpg
+2026-03-25 13:50:23  [CRITICAL]  ALERT: Weapon detected (conf=92%)
+2026-03-25 13:50:24  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-03-25 13:50:31  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-25 13:50:32  [INFO    ]  Quit requested.
+2026-03-25 13:50:32  [INFO    ]  Shutting down...
+2026-03-25 13:50:32  [INFO    ]  Database closed.
+2026-03-25 13:50:32  [INFO    ]  GuardSight AI stopped. Total alerts: 6
+2026-03-25 13:55:06  [INFO    ]  ============================================================
+2026-03-25 13:55:06  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-25 13:55:06  [INFO    ]  ============================================================
+2026-03-25 13:55:06  [INFO    ]  Database ready: guardsight.db
+2026-03-25 13:55:07  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-25 13:55:07  [INFO    ]  Weapon model loaded: weapon_model.pt
+2026-03-25 13:55:13  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-25 13:55:15  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260325_135515.jpg
+2026-03-25 13:55:15  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260325_135515.jpg
+2026-03-25 13:55:15  [CRITICAL]  ALERT: Weapon detected (conf=93%)
+2026-03-25 13:55:23  [INFO    ]  ✅ Email sent: 🚨 GuardSight ALERT: WEAPON DETECTED
+2026-03-25 13:55:27  [INFO    ]  Quit requested.
+2026-03-25 13:55:27  [INFO    ]  Shutting down...
+2026-03-25 13:55:28  [INFO    ]  Database closed.
+2026-03-25 13:55:28  [INFO    ]  GuardSight AI stopped. Total alerts: 1
+2026-03-25 13:57:16  [INFO    ]  ============================================================
+2026-03-25 13:57:16  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-25 13:57:16  [INFO    ]  ============================================================
+2026-03-25 13:57:16  [INFO    ]  Database ready: guardsight.db
+2026-03-25 13:57:17  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-25 13:57:17  [INFO    ]  Weapon model loaded: 
+2026-03-25 13:57:23  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-25 13:57:24  [INFO    ]  Shutting down...
+2026-03-25 13:57:24  [INFO    ]  Database closed.
+2026-03-25 13:57:25  [INFO    ]  GuardSight AI stopped. Total alerts: 0
+2026-03-25 13:59:19  [WARNING ]  Weapon model disabled.
+2026-03-25 14:01:53  [INFO    ]  ============================================================
+2026-03-25 14:01:53  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-25 14:01:53  [INFO    ]  ============================================================
+2026-03-25 14:01:53  [INFO    ]  Database ready: guardsight.db
+2026-03-25 14:01:54  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-25 14:01:54  [INFO    ]  Weapon model loaded: weapon_model.pt
+2026-03-25 14:02:01  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-25 14:02:02  [INFO    ]  Snapshot saved: static\snapshots\WEAPON_20260325_140202.jpg
+2026-03-25 14:02:02  [DEBUG   ]  DB alert: Weapon Detected | Critical | WEAPON_20260325_140202.jpg
+2026-03-25 14:02:02  [CRITICAL]  ALERT: Weapon detected (conf=92%)
+2026-03-25 14:02:06  [INFO    ]  Quit requested.
+2026-03-25 14:02:06  [INFO    ]  Shutting down...
+2026-03-25 14:02:06  [INFO    ]  Database closed.
+2026-03-25 14:02:06  [INFO    ]  GuardSight AI stopped. Total alerts: 1
+2026-03-25 14:04:25  [INFO    ]  ============================================================
+2026-03-25 14:04:25  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-03-25 14:04:25  [INFO    ]  ============================================================
+2026-03-25 14:04:25  [INFO    ]  Database ready: guardsight.db
+2026-03-25 14:04:26  [INFO    ]  Alarm loaded: alarm.mp3
+2026-03-25 14:04:31  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-03-25 14:04:40  [INFO    ]  Restricted zone set: (1016,101)→(1271,688)
+2026-03-25 14:04:40  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260325_140440.jpg
+2026-03-25 14:04:40  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260325_140440.jpg
+2026-03-25 14:04:40  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-03-25 14:04:48  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260325_140448.jpg
+2026-03-25 14:04:48  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260325_140448.jpg
+2026-03-25 14:04:48  [WARNING ]  ALERT: Loitering 15s
+2026-03-25 14:04:48  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-03-25 14:04:56  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-03-25 14:04:59  [INFO    ]  Restricted zone set: (19,126)→(325,614)
+2026-03-25 14:05:18  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260325_140518.jpg
+2026-03-25 14:05:18  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260325_140518.jpg
+2026-03-25 14:05:18  [WARNING ]  ALERT: Loitering 45s
+2026-03-25 14:05:25  [INFO    ]  Quit requested.
+2026-03-25 14:05:25  [INFO    ]  Shutting down...
+2026-03-25 14:05:25  [INFO    ]  Database closed.
+2026-03-25 14:05:25  [INFO    ]  GuardSight AI stopped. Total alerts: 3
+2026-04-02 11:08:37  [INFO    ]  ============================================================
+2026-04-02 11:08:37  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-04-02 11:08:37  [INFO    ]  ============================================================
+2026-04-02 11:08:37  [INFO    ]  Database ready: guardsight.db
+2026-04-02 11:08:38  [INFO    ]  Alarm loaded: alarm.mp3
+2026-04-02 11:08:45  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-04-02 11:08:57  [INFO    ]  Restricted zone set: (383,142)→(945,641)
+2026-04-02 11:08:57  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260402_110857.jpg
+2026-04-02 11:08:57  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260402_110857.jpg
+2026-04-02 11:08:57  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-04-02 11:09:03  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260402_110903.jpg
+2026-04-02 11:09:03  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260402_110903.jpg
+2026-04-02 11:09:03  [WARNING ]  ALERT: Loitering 15s
+2026-04-02 11:09:06  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-04-02 11:09:08  [INFO    ]  Quit requested.
+2026-04-02 11:09:08  [INFO    ]  Shutting down...
+2026-04-02 11:09:08  [INFO    ]  Database closed.
+2026-04-02 11:09:09  [INFO    ]  GuardSight AI stopped. Total alerts: 2
+2026-04-02 12:07:31  [INFO    ]  ============================================================
+2026-04-02 12:07:31  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-04-02 12:07:31  [INFO    ]  ============================================================
+2026-04-02 12:07:31  [INFO    ]  Database ready: guardsight.db
+2026-04-02 12:07:32  [INFO    ]  Alarm loaded: alarm.mp3
+2026-04-02 12:07:39  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-04-02 12:07:42  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260402_120742.jpg
+2026-04-02 12:07:42  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260402_120742.jpg
+2026-04-02 12:07:42  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-04-02 12:07:47  [INFO    ]  Restricted zone set: (331,225)→(693,635)
+2026-04-02 12:07:47  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-04-02 12:07:47  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260402_120747.jpg
+2026-04-02 12:07:47  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260402_120747.jpg
+2026-04-02 12:07:47  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-04-02 12:07:54  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-04-02 12:07:57  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260402_120757.jpg
+2026-04-02 12:07:57  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260402_120757.jpg
+2026-04-02 12:07:57  [WARNING ]  ALERT: Loitering 15s
+2026-04-02 12:08:03  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-04-02 12:08:17  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260402_120817.jpg
+2026-04-02 12:08:17  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260402_120817.jpg
+2026-04-02 12:08:17  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-04-02 12:08:20  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260402_120820.jpg
+2026-04-02 12:08:20  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260402_120820.jpg
+2026-04-02 12:08:20  [WARNING ]  ALERT: Crowd density — 3 persons
+2026-04-02 12:08:23  [INFO    ]  ✅ Email sent: 🚧 GuardSight ALERT: Restricted Zone Breach
+2026-04-02 12:08:26  [INFO    ]  ✅ Email sent: ⚠ GuardSight ALERT: High Crowd Density
+2026-04-02 12:08:27  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260402_120827.jpg
+2026-04-02 12:08:27  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260402_120827.jpg
+2026-04-02 12:08:27  [WARNING ]  ALERT: Loitering 45s
+2026-04-02 12:08:33  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-04-02 12:08:47  [INFO    ]  Snapshot saved: static\snapshots\ZONE_20260402_120847.jpg
+2026-04-02 12:08:47  [DEBUG   ]  DB alert: Zone Intrusion | Critical | ZONE_20260402_120847.jpg
+2026-04-02 12:08:47  [WARNING ]  ALERT: Zone breach — 1 intruder(s)
+2026-04-02 12:08:50  [INFO    ]  Snapshot saved: static\snapshots\CROWD_20260402_120850.jpg
+2026-04-02 12:08:50  [DEBUG   ]  DB alert: Crowd Density | High | CROWD_20260402_120850.jpg
+2026-04-02 12:08:50  [WARNING ]  ALERT: Crowd density — 4 persons
+2026-04-02 12:08:52  [INFO    ]  Quit requested.
+2026-04-02 12:08:52  [INFO    ]  Shutting down...
+2026-04-02 12:08:53  [INFO    ]  Database closed.
+2026-04-02 12:08:53  [INFO    ]  GuardSight AI stopped. Total alerts: 8
+2026-04-02 16:02:51  [INFO    ]  ============================================================
+2026-04-02 16:02:51  [INFO    ]    GuardSight AI v2.0 — Starting
+2026-04-02 16:02:51  [INFO    ]  ============================================================
+2026-04-02 16:02:51  [INFO    ]  Database ready: guardsight.db
+2026-04-02 16:02:52  [INFO    ]  Alarm loaded: alarm.mp3
+2026-04-02 16:02:59  [INFO    ]  Camera open. Drag to draw restricted zone. Press Q to quit.
+2026-04-02 16:03:02  [INFO    ]  Snapshot saved: static\snapshots\RUNNING_20260402_160302.jpg
+2026-04-02 16:03:02  [DEBUG   ]  DB alert: Running Detected | High | RUNNING_20260402_160302.jpg
+2026-04-02 16:03:02  [WARNING ]  ALERT: Running detected ID=2 speed=39
+2026-04-02 16:03:07  [INFO    ]  Snapshot saved: static\snapshots\RUNNING_20260402_160307.jpg
+2026-04-02 16:03:07  [DEBUG   ]  DB alert: Running Detected | High | RUNNING_20260402_160307.jpg
+2026-04-02 16:03:07  [WARNING ]  ALERT: Running detected ID=8 speed=29
+2026-04-02 16:03:10  [INFO    ]  ✅ Email sent: 🏃 GuardSight ALERT: Running Detected
+2026-04-02 16:03:17  [INFO    ]  Snapshot saved: static\snapshots\LOITER_20260402_160317.jpg
+2026-04-02 16:03:17  [DEBUG   ]  DB alert: Loitering | High | LOITER_20260402_160317.jpg
+2026-04-02 16:03:17  [WARNING ]  ALERT: Loitering 15s
+2026-04-02 16:03:24  [INFO    ]  Snapshot saved: static\snapshots\RUNNING_20260402_160324.jpg
+2026-04-02 16:03:24  [DEBUG   ]  DB alert: Running Detected | High | RUNNING_20260402_160324.jpg
+2026-04-02 16:03:24  [WARNING ]  ALERT: Running detected ID=25 speed=65
+2026-04-02 16:03:28  [INFO    ]  ✅ Email sent: 🏃 GuardSight ALERT: Running Detected
+2026-04-02 16:03:29  [INFO    ]  ✅ Email sent: ⏱ GuardSight ALERT: Sustained Loitering
+2026-04-02 16:03:33  [INFO    ]  Snapshot saved: static\snapshots\RUNNING_20260402_160333.jpg
+2026-04-02 16:03:33  [DEBUG   ]  DB alert: Running Detected | High | RUNNING_20260402_160333.jpg
+2026-04-02 16:03:33  [WARNING ]  ALERT: Running detected ID=2 speed=25
+2026-04-02 16:03:34  [INFO    ]  Quit requested.
+2026-04-02 16:03:34  [INFO    ]  Shutting down...
+2026-04-02 16:03:35  [INFO    ]  Database closed.
+2026-04-02 16:03:35  [INFO    ]  GuardSight AI stopped. Total alerts: 5
